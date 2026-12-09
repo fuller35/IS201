@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Basketball</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+    <header class="page-header">NBA Basketball</header>
+    <nav class="page-nav" aria-label="Page links">
+        <a href="#highlights">Highlights</a>
+        <a href="#tableau-heading">Data visualization</a>
+        <a href="webapp.html">Play Blackjack</a>
+        <a class="resume-link" href="indexwebdevproject.html">Resume home</a>
+    </nav>
+    <main>
+        <img class="background-image" src="assets/img/NBA%20Logo.jpg" alt="NBA logo">
+        <h2>Favorite 5 Players</h2>
+        <ol>
+            <li>Kevin Durant</li>
+            <li>Dylan Harper</li>
+            <li>Cade Cunningham</li>
+            <li>Darryn Peterson</li>
+            <li>Jaden McDaniels</li>
+        </ol>
+        <h2 id ="highlights">Highlights</h2>
+        <div class="video-embed" style="max-width: 800px; aspect-ratio: 16 / 9;">
+            <iframe
+                src="https://www.youtube.com/embed/gEFGGwBHOVE"
+                title="Top 5 NBA Highlights"
+                style="width: 100%; height: 100%; border: 0;"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+        <section aria-labelledby="tableau-heading">
+            <h2 id="tableau-heading">NBA Value Visualization</h2>
+            <div class="tableau-frame" style="width: 100%; height: 600px;">
+                <tableau-viz
+                    src="https://public.tableau.com/views/WhogivesthemostforthemoneyNBA2026-27/League?:showVizHome=no"
+                    toolbar="bottom"
+                    hide-tabs
+                    style="display: block; width: 100%; height: 100%;">
+                </tableau-viz>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
